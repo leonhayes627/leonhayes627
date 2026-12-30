@@ -1,4 +1,4 @@
-![nullixdev — Lost in logic, found in code.](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:502078,100:b35dff&height=220&section=header&text=nullixdev&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Lost%20in%20logic%2C%20found%20in%20code.&descSize=18&descAlignY=58&animation=fadeIn)
+![Sijie Wang — Lost in logic, found in code.](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:502078,100:b35dff&height=220&section=header&text=Sijie%20Wang&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Lost%20in%20logic%2C%20found%20in%20code.&descSize=18&descAlignY=58&animation=fadeIn)
 
 **ARXIV → AI → READING**
 
