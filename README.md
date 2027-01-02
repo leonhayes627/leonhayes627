@@ -18,4 +18,16 @@
 
 [![Project](https://img.shields.io/badge/PROJECT-OPEN-8A4FC6?style=for-the-badge)](https://github.com/leonhayes627/arxiv-deepseek) [![Releases](https://img.shields.io/badge/RELEASES-DOWNLOAD-30363D?style=for-the-badge)](https://github.com/leonhayes627/arxiv-deepseek/releases)
 
+## ✦ Featured project / 02
+
+### [Rollout-speed-up · 机器人任务仿真加速](https://github.com/leonhayes627/Rollout-speed-up)
+
+将 UniRobotAgent 的交互式评测接入 RoboScope-Kit，在单张 GPU 上并行运行多个仿真回合。
+
+| 接入 | 仿真 |
+| :--- | :--- |
+| 观测与动作转换 · 工具调用对齐 | 并行回合 · 可复现基准 |
+
+[![Project](https://img.shields.io/badge/PROJECT-OPEN-8A4FC6?style=for-the-badge)](https://github.com/leonhayes627/Rollout-speed-up)
+
 ![](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:502078,100:b35dff&height=80&section=footer)
